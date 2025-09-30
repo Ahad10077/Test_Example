@@ -42,7 +42,7 @@ export default function SignupScreen() {
   };
 
   const handleLogin = () => {
-    router.push('/login');
+    router.push('/Login');
   };
 
   return (
